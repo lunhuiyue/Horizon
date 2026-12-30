@@ -22,15 +22,39 @@
         "type": "trending",
         "since": "daily",
         "category": "oss",
-        "profile": "tech-news"
+        "profile": "tech-blog"
       }
     ],
     "rss": [
       {
         "name": "Simon Willison",
         "url": "https://simonwillison.net/atom/everything/",
-        "category": "ai-news",
-        "profile": "tech-blog"
+        "category": "ai-guide",
+        "profile": "ai-creator"
+      },
+      {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/feed.xml",
+        "category": "ai-guide",
+        "profile": "ai-creator"
+      },
+      {
+        "name": "NASA 每日天文图",
+        "url": "https://science.nasa.gov/feed/apod-basic/",
+        "category": "astronomy",
+        "profile": "science-news"
+      },
+      {
+        "name": "NASA 官方新闻",
+        "url": "https://www.nasa.gov/feed/",
+        "category": "astronomy",
+        "profile": "science-news"
+      },
+      {
+        "name": "Space.com",
+        "url": "https://www.space.com/feeds/all",
+        "category": "astronomy",
+        "profile": "science-news"
       }
     ]
   },
@@ -42,14 +66,23 @@
         "threshold": 7.5,
         "topic_dedup": true
       },
+      "ai-creator": {
+        "threshold": 6.0,
+        "topic_dedup": true
+      },
       "tech-blog": {
-        "threshold": 6.5,
+        "threshold": 5.5,
         "topic_dedup": false
+      },
+      "science-news": {
+        "threshold": 6.0,
+        "topic_dedup": true
       }
     }
   },
   "digest": {
-    "max_items": 15,
+    "max_items": 20,
+    "group_by": "profile",
     "default_group": "other",
     "default_group_limit": 5
   }
