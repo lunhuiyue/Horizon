@@ -18,3 +18,10 @@ Cite the exact history result IDs in `source_refs`. Attribute dates to the diges
 # Profile writing rules
 
 Use a short, accurate title of no more than 15 words without clickbait; for languages that do not normally separate words with spaces, use one comparably short phrase. Preserve the product or project name and the distinguishing change. The `summary` block is the main body. Every emitted block must contain complete sentences. Keep blocks concrete and non-overlapping. Avoid stock phrases such as "marks a major milestone" or "will reshape the industry" unless the supplied evidence explains a specific, material effect.
+
+## 中文读者补充偏好
+
+- 请面向非专业开发者的中文读者来写，表达尽量平实口语，少堆砌术语。
+- 正文里首次出现生僻英文缩写、底层协议或陌生开源名时，用括号补一句极短的通俗说明（大约 8 到 15 个字），常见词不必重复解释。
+- 如果本条没有值得说的实际变化，保持精简即可，不要为了凑字数强行拉长。
+- 在“impact`（实际影响）”里优先用一两句讲清它和普通用户、折腾党或自学者有什么关系。
