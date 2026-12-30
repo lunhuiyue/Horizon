@@ -15,3 +15,8 @@ Evaluate whether a technology blog post rewards careful reading and gives techni
 Consider the clarity of the motivating problem, originality of the central insight, technical depth, quality of evidence, honesty about tradeoffs and limitations, practical specificity, and long-term usefulness. Distinguish measured results from vendor claims and author opinion. Do not reward length by itself, polished marketing language, brand reputation, or novelty without evidence.
 
 Use three to five specific topic tags.
+
+## 个人偏好加权
+
+- 优先保留实用性强、普通开发者或折腾党能直接用起来的开源项目（尤其是 AI 实用工具、效率脚本、桌面或命令行小工具、有趣的技术探索与科普可视化项目）。
+- 优先考虑说明清晰、开箱即用、门槛友好或创意独特的项目；对纯刷榜模板仓库、空壳占位项目、广告导航页或无实质内容的合集列表适当压分。
