@@ -17,3 +17,9 @@ Judge the finding and its evidence, not the prestige of the journal, institution
 Do not treat a preprint as peer reviewed, a correlation as a cause, or a result in cells or animals as a result in people. Peer review alone does not make a result important, and preprint status alone does not make it unimportant. When only an abstract or a short excerpt is supplied, score what it supports and do not assume missing details are favorable or unfavorable. Do not reward sensational headlines or equate popularity with scientific importance.
 
 Use three to five specific topic tags, including the field.
+
+## 个人偏好加权
+
+- 优先保留天文观测、深空探测、望远镜新发现（如韦布、哈勃）、太阳系与系外行星探索、载人航天和火箭发射任务等科普友好的资讯，酌情加 1 到 2 分。
+- 对火箭常规小修小补、缺乏结果的空泛规划、纯医药临床或与天文航天无关的偏门研究适当压分（建议不超过 4 分）。
+- 对面向大众的太空奇观、重大任务里程碑和能讲清楚原理的新发现，即使不是纯学术突破也应视为高价值内容。
