@@ -22,3 +22,10 @@ History search returns earlier Horizon summaries as candidate context. Use at mo
 # Profile writing rules
 
 Use a short, accurate title of no more than 15 words without clickbait; for languages that do not normally separate words with spaces, use one comparably short phrase. State the finding rather than teasing it. The `summary` block is the main body. Every emitted block must contain complete sentences. Keep blocks concrete and non-overlapping. Avoid words such as "breakthrough", "cure", or "proves" unless the evidence specifically supports them.
+
+## 中文读者补充偏好
+
+- 请面向非专业科研人员的中文读者来写，像靠谱的科普作者一样用平实好懂的中文大白话解释，少堆砌生僻术语和公式。
+- 正文首次出现英文缩写、望远镜或任务代号、天文学专业词时，用括号补一句极短的通俗说明（大约 8 到 15 个字），常见词不必重复解释。
+- 如果本条包含实际发现或任务进展，顺手用一两句讲清它“新在哪里、为什么好玩或值得关注”，别干巴巴复述通稿标题。
+- 保持精简，不要为了凑字数强行拉长。
