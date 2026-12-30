@@ -63,19 +63,19 @@
     "default_profile": "tech-news",
     "profile_settings": {
       "tech-news": {
-        "threshold": 7.5,
+        "threshold": 6.5,
         "topic_dedup": true
       },
       "ai-creator": {
-        "threshold": 6.0,
+        "threshold": 5.0,
         "topic_dedup": true
       },
       "tech-blog": {
-        "threshold": 5.5,
+        "threshold": 4.0,
         "topic_dedup": false
       },
       "science-news": {
-        "threshold": 6.0,
+        "threshold": 5.5,
         "topic_dedup": true
       }
     }
@@ -84,6 +84,6 @@
     "max_items": 20,
     "group_by": "profile",
     "default_group": "other",
-    "default_group_limit": 5
+    "default_group_limit": 20
   }
 }
